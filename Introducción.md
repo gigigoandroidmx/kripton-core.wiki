@@ -11,7 +11,6 @@ Kripton fue ideado para solucionar esta problemática en el desarrollo de proyec
 * Contiene funcionalidad de navegación para aplicaciones Android
 * Funcionalidades para listas utilizando recyclerView, Adapter y ViewHolder
 * Extensión Retrofit para peticiones de red y manejo de errores de dichas peticiones
-* *callback, thread executor
-* *Permisos
+* Manejo de Permisos de usuario
 * Manejo de branding con temas y estilos dinámicos
 
