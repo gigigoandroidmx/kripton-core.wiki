@@ -6,6 +6,6 @@ dependencies {
     compile 'com.github.gigigoandroidmx.kripton-core:kretrofitmanager'
     compile 'com.github.gigigoandroidmx.kripton-core:kbase'
 }
-
+````
 
 
