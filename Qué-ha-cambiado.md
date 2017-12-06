@@ -6,9 +6,9 @@ Se crea la primer versión de la librería, en donde el manejo de las peticiones
 
 **v2.0**
 
-Se concentra la estructura de la primer versión en el paquete kbase.
-Se agrega un manejador para la navegación entre pantallas.
-Se actualizan y mejoran todos los componentes de la primer versión.
-Se agrega el manejo de Branding con temas y estilos dinámicos.
-Se agrega el manejo de RecyclerView para mostrar en pantalla el componente de listas.
-Se agrega la extensión del Manejador de Retrofit para peticiones de red.
+* Se concentra la estructura de la primer versión en el paquete kbase.
+* Se agrega un manejador para la navegación entre pantallas.
+* Se actualizan y mejoran todos los componentes de la primer versión.
+* Se agrega el manejo de Branding con temas y estilos dinámicos.
+* Se agrega el manejo de RecyclerView para mostrar en pantalla el componente de listas.
+* Se agrega la extensión del Manejador de Retrofit para peticiones de red.
