@@ -34,16 +34,21 @@ Es una extensión de Retrofit donde se agrega funcionalidad para mejorar el mane
 
 * **Branding**
 
+Define la estructura y funcionalidad para el manejo de Temas y estilos dinámicos para aplicar branding en el proyecto. Esta parte está definido en el módulo **kbranding** que consta de los paquetes [kbranding](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kbranding/package-frame.html), [kbranding.adapter](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kbranding/adapter/package-frame.html) y [kbranding.binding](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kbranding/binding/package-frame.html)
 ***
 
 * **Manejo de Permisos de Usuario**
+
+Define la estructura y funcionalidad para el manejo de permisos de usuario, esto en el paquete [permissions](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kbranding/binding/package-frame.html)
 
 ***
 
 * **Shared Preferences**
 
+Define la funcionalidad para manipular información de Shared Preferences, se encuentra en el paquete [sharedpreferences](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kbase/presentation/utils/sharedpreferences/package-frame.html)
 ***
 
 * **Widgets**
 
+Se utiliza para el manejo de widgets, se encuentra en el paquete [widget](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kbase/presentation/widget/package-frame.html)
 ***
