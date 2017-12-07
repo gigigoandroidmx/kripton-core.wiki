@@ -1,4 +1,16 @@
-Para utilizar la librería Kripton, se agregan las dependencias en el Gradle de app
+Para utilizar la librería Kripton, se agrega en el archivo build.gradle del proyecto
+
+````python
+allprojects {
+    repositories {
+
+        maven { url 'https://jitpack.io' }
+    }
+}
+````
+
+
+Se agregan las dependencias en el Gradle de app
 
 ````python
 dependencies {
