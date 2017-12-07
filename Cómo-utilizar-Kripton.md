@@ -6,7 +6,8 @@ import com.gigigo.kbase.presentation.ui.IFragmentListener;
 
 import {su-paquete}.R;
 
-public class RegisterActivity extends KActivityBase implements IFragmentListener {
+public class RegisterActivity extends KActivityBase
+        implements IFragmentListener {
 
     @Override
     protected int getLayoutResourceId() {
