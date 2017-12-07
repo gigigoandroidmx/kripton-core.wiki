@@ -31,7 +31,7 @@ public class RegisterActivity extends KActivityBase
 }
 ````
 
-En este caso se hereda de la clase [KActivityBase](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kbase/presentation/ui/KActivityBase.html) y se utiliza la interfaz [IFragmentListener](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kbase/presentation/ui/IFragmentListener.html) en la cual se deben definir los métodos:
+En este caso se hereda de la clase [KActivityBase](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kbase/presentation/ui/KActivityBase.html) y se utiliza la interfaz [IFragmentListener](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kbase/presentation/ui/IFragmentListener.html) en la cual se deben implementar los métodos:
 
 * showError
 * showProgress
