@@ -15,7 +15,7 @@ La navegación se encuentra en dos clases, en la clase [KActivity](https://kript
 
 * **Callback**
 
-La clase [CallbackAdapter](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kbase/data/CallbackAdapter.html) maneja las respuestas de los servicios REST, tanto si son respuestas exitosas como si son respuestas con error.
+La clase [CallbackAdapter](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kbase/data/CallbackAdapter.html) declarada en el módulo kbase, maneja las respuestas de los servicios REST, tanto si son respuestas exitosas como si son respuestas con error.
 
 
 ***
@@ -29,6 +29,7 @@ Define la estructura y funcionalidad base para el manejo de listas con RecyclerV
 
 * **Retrofit Manager**
 
+Es una extensión de Retrofit donde se agrega funcionalidad para mejorar el manejo de las peticiones y respuestas de red. También facilita la configuración y creación de peticiones de red por medio de Retrofit. Toda esta funcionalidad está definida en el módulo [kretrofitmanager](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kretrofitmanager/package-frame.html)
 ***
 
 * **Branding**
