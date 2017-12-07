@@ -2,9 +2,9 @@ Para utilizar la librería Kripton, se agregan las dependencias en el Gradle de 
 
 ````python
 dependencies {
-    compile 'com.github.gigigoandroidmx.kripton-core:kmvp'
-    compile 'com.github.gigigoandroidmx.kripton-core:kretrofitmanager'
-    compile 'com.github.gigigoandroidmx.kripton-core:kbase'
+    compile 'com.github.gigigoandroidmx.kripton-core:kmvp:{latest version}'
+    compile 'com.github.gigigoandroidmx.kripton-core:kretrofitmanager:{latest version}'
+    compile 'com.github.gigigoandroidmx.kripton-core:kbase:{latest version}'
 }
 ````
 
