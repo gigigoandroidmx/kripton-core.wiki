@@ -15,12 +15,14 @@ La navegación se encuentra en dos clases, en la clase [KActivity](https://kript
 
 * **Callback**
 
+La clase [CallbackAdapter](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/com/gigigo/kbase/data/CallbackAdapter.html) maneja las respuestas de los servicios REST, tanto si son respuestas exitosas como si son respuestas con error.
 
 
 ***
 
-* **Recycler, Adapter, ViewHolder**
+* **Manejo de Listas por medio de Recycler**
 
+Define la estructura y funcionalidad base para el manejo de listas con RecyclerView, esto por medio de las clases [KAdapter](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/gigigo/com/kmvp/KAdapter.html) y [KViewHolder](https://kripton-documentation.firebaseapp.com/kripton_2.0/JavaDoc/gigigo/com/kmvp/KViewHolder.html)
 
 
 ***
